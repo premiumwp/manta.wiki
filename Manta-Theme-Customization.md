@@ -1,4 +1,4 @@
-All of the theme options for Suri Theme are built right into the native WordPress Theme Customizer. To start customizing the appearance and style of your site, navigate to **Appearance -> Customize**.
+All of the theme options for Manta Theme are built right into the native WordPress Theme Customizer. To start customizing the appearance and style of your site, navigate to **Appearance -> Customize**.
 
 The Customizer options are shown side-by-side with a preview of your website, so you can test the effect of changes in real time. To make changes, all you have to do is select each of the available options and edit their settings.
 
