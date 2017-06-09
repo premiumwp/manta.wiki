@@ -6,6 +6,7 @@ Things we need to cover in this documentation.
 2. Theme Customizer
 3. Theme features
 4. How to extend this theme (Working with manta hooks, filters and template parts)
+5. How to create and setup child theme with Manta
 5. Accessibility (Why should we have an  accessibility ready theme)
 6. How to optimize Manta theme for faster websites (Theme pagespeed and other scores, there relevance and action plan)
 7. How this theme is made SEO friendly (Is this theme SEO friendly. What it does and what it doesn't)
