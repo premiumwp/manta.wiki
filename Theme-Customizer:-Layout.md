@@ -1,1 +1,0 @@
-section to explain layout settings
