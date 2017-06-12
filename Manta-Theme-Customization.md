@@ -47,3 +47,16 @@ Options to change theme layout.
    5. If no options selected, default layout options are, "Full width (No sidebar)" if no sidebar is active. "Content-Sidebar" if Primary Sidebar is active. "Sidebar-Content-Sidebar" if both primary and secondary sidebar are active.
 8. You can choose to have separate layouts for (index/archive/search) and Single posts and Single pages. To do this, click on **Different layout for posts/pages**. Immediately you will see two additional options to choose separate layout options for single post and page. By default they will be same as Global layout.
 9. You can choose to have separate layouts for one individual post/page. On post edit screen, you will see layout options in right sidebar. Choose an appropriate layout. However, **Different layout for posts/pages** option must be checked. Otherwise global layout will be visible irrespective of option selected.
+
+### Dimensions
+
+Change Overall site width, primary sidebar and secondary width.
+1. Site widths are only applicable for desktop/laptop screen sizes (Screen size greater than 1024px)
+2. "Overall Site Width" option will change overall site width. **Note:** Overall site width will fallback to theme default site width if device screen size is less than chosen overall site width. Click on Reset icon to reset overall site width to theme default.
+3. "Primary Sidebar Width" will change width of primary sidebar. Main content width will be automatically adjusted to accommodate changed primary sidebar width. Obviously, this option will only work if primary sidebar is active.
+4. "Secondary Sidebar Width" will change width of secondary sidebar. Main content width will be automatically adjusted to accommodate changed secondary sidebar width. Obviously, this option will only work if secondary sidebar is active.
+
+### Blog
+
+Blog specific customization options,
+1. You can switch between displaying post excerpt or full content on Home or Archive pages by choosing "Excerpt Or Full Content". 
