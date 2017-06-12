@@ -1,1 +1,0 @@
-Section to explain colors settings
