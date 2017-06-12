@@ -1,1 +1,0 @@
-Section to explain typography settings.
