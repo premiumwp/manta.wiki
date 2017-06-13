@@ -59,4 +59,16 @@ Change Overall site width, primary sidebar and secondary width.
 ### Blog
 
 Blog specific customization options,
-1. You can switch between displaying post excerpt or full content on Home or Archive pages by choosing "Excerpt Or Full Content". 
+1. You can switch between displaying post excerpt or full content on Home or Archive pages by choosing "Excerpt Or Full Content". **Note:** if you have used `<!--more-->` tag for individual post,
+   1. Only excerpt up to 40 (or up to customized excerpt length) will be visible. 'Excerpt' customizer option will supersede `<!--more-->` tag.
+   2.  `<!--more-->` tag will supersede 'Full Content' option. It means if 'Full Content' customizer option is selected and `<!--more-->` tag is used for individual post, excerpt up to `<!--more-->` tag will be shown.
+   3. If there is no `<!--more-->` tag for a post, 'Full Content' or 'Excerpt' will be shown on home or archive page, based on customizer option selected.
+2. With "Excerpt Length" customizer option, you can change number of words to be shown as post excerpt on home, archive or search pages. Obviously, this option will not work if "Full Content" option is selected.
+3. Option "Change Excerpt Read More text" to customize read more text while displaying excerpts.
+4. With "Display thumbnail image on single posts" option, you can chose to show or hide featured image on individual single posts and with "Full Content" display on home or archive pages.
+
+### Copyright
+
+Customize site specific Copyright text.
+1. You can change Copyright text using this option. This option will not take HTML characters. To write '©' symbol just copy and paste this symbol in Copyright textbox.
+2. You can right multiple lines or paragraphs in this text box.
