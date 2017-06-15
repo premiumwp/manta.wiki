@@ -3,13 +3,8 @@ Although, Manta theme provide lots of customization options to its users. Howeve
 Manta theme is built with extensive use of *Hooks* and *Template parts*. The purpose of using them is simple, let the end user to modify a theme without actually editing the themes files (via child themes). With hooks and template parts, you can completely customize the theme to your liking or needs.
 
 Hooks are a part of WordPress itself and are of two types:
-* Actions
-* Filters
-Actions are places in the code where a developer says:
-“I'm at this milestone if you want to do anything now's your chance”.
-
-And filters are where the developer says:
-“I've just calculated this thing if you want to do anything to this value now's your chance”.
+* Actions : These are places in the code where a developer says: “I'm at this milestone if you want to do anything now's your chance”.
+* Filters : These are where the developer says: “I've just calculated this thing if you want to do anything to this value now's your chance”.
 
 Hooks are very flexible and works without any overwriting, and all customizations are self-contained as a function or plugin. However, hooks are relatively difficult to understand and working with them is a bit difficult for novice users. There are higher chances of making mistakes and get frustrated.
 
