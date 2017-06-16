@@ -20,3 +20,7 @@ Their are many added benefits of this method as well,
 1. Use Action hooks to easily show, hide or move template part (HTML markup) within the page.
 2. Use Action hooks to easily add content above or below any given template part (HTML markup).
 3. Use template parts in child theme to override similar file in the parent theme.
+
+We use hooks to load template parts or WordPress core functions for page markup. All template parts for displaying various sections of the page are available in /template-parts folder. Create a exactly similar empty folder structure for template parts in your child theme, copy and paste any file that you want to change in appropriate folder. Any file in your child theme folder will override similar file in parent theme.
+
+All hooked loading functions are available in /lib/classes/display.php. List of all available Action and filter hooks are as follows,
