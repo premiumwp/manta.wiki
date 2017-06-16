@@ -5,9 +5,16 @@ The ideas behind creating child theme is to cater end user's need to make adjust
 3. With a good parent theme your wordpress development time will reduce drastically.
 4. A good parent theme gives safety of fallback, in case you forget to code for something.
 
-Risks/ Challenges in using child theme.
+Although any WordPress theme can have child theme, but not all wordpress themes are good parent themes. Risks/ Challenges in using child theme.
 1. One time learning curve for creating and working with child themes.
 2. You have to understand the parent theme to make proper changes in it.
+
+**Manta theme is an ideal parent theme. With clean, robust and easy to understand code infrastructure, extensive use of Actions & Filter hooks and use of template parts will make it very easy to customize the theme to your needs.
+
 3. Your parent theme’s developers may loose interest and stop supporting it. 
 
-Although any WordPress theme can have child theme, but not all wordpress themes are good parent themes. Manta theme is an ideal parent theme. With clean, robust and easy to understand code infrastructure, extensive use of Actions & Filter hooks and use of template parts will make it very easy to customize the theme to your needs. We are also committed to follow latest standards, provide support and updates for this theme for a very long time, so there is no worry of using an obsolete parent theme.
+**At Manta, we are committed to follow latest standards, provide support and updates for this theme for a very long time, so there is no worry of using an obsolete parent theme.
+
+4. Drastic changes in parent theme may break your site or produce unexpected results.
+
+**At Manta, we know what can hurt or annoy our users, therefore we extensively test our theme before releasing even a minor update to ensure it won't break the site. We also maintain a list of all proposed changes on our website to keep our users informed on what is expected to change as future updates.
